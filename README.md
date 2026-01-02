@@ -33,11 +33,50 @@ Webproject
 
     <img src="image.png" alt="Random Image">
 
+    <br>
+
+    <b> Bold </b>
+    <i> italian </i>
+    <u> underline </u>
+
     <div> Hello There </div>
     <div> Hello There </div>
 
     <span> hello there </span>
     <span> hello there </span>
+
+    <table border="Black"> 
+        <caption> 
+            Food Menu 
+        </caption>
+        <thead>
+        <tr>
+            <th> rowspan ="2" Item </th>
+            <th> colspan ="2" price </th>
+        </tr>
+        <tr>
+            <td> INR </td>
+            <td> USD </td>
+        </tr>
+        </thead>
+    </body>
+        <tr>
+            <td> Frooti </td>
+            <td> 10 </td>
+            <td> 0.14 </td>
+        </tr>
+        <tr>
+            <td> Samosa </td>
+            <td> 12</td>
+            <td> 0.17 </td>
+        </tr>
+         <tr>
+            <td> chips </td>
+            <td> 20</td>
+            <td> 0.28</td>
+        </tr>
+
+    </table>
 
     <br><br>
 
@@ -72,10 +111,19 @@ Webproject
             <option>
                 SE
             </option>
-            </option>
-                TE
             <option>
+                TE
+            </option>
+            <option>
+                BE
+            </option>
+            
         </select>
+
+        <label for = "feedback"> please provide your valuable feedback :</label>
+        <textarea id = "feedback"> </textarea>
+        
+        <button> submit </button>
 
     </form>
 
@@ -86,3 +134,4 @@ Webproject
 </body>
 </head>
 </doctype>
+
